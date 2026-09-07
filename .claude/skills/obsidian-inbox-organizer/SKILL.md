@@ -1,6 +1,6 @@
 ---
 name: obsidian-inbox-organizer
-description: Safely initialize or organize an Obsidian vault by turning loose captures into traceable Sources, reusable Knowledge, Projects, work reviews, and ready-to-paste System Prompts. Use when the user asks to initialize or organize an Inbox, vault, sources, knowledge, or fragmented notes.
+description: Safely initialize or organize an Obsidian vault by turning loose captures into traceable Sources, reusable Knowledge, Projects, work reviews, concrete tool application cases, and ready-to-paste System Prompts. Use when the user asks to initialize or organize an Inbox, vault, sources, knowledge, or fragmented notes.
 ---
 
 # Obsidian Knowledge Organizer

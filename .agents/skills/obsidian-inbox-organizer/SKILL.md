@@ -1,6 +1,6 @@
 ---
 name: obsidian-inbox-organizer
-description: Safely initialize this workflow in an Obsidian vault, incrementally distill loose captures into connected knowledge, or refactor existing Sources and Knowledge when explicitly requested. Handles URLs, images, attachments, verification, deduplication, canonical notes, meaningful links, noise removal, work reviews, and reusable Knowledge System Prompts. Use when the user asks to initialize or organize an Inbox, vault, knowledge base, work review, or fragmented captures.
+description: Safely initialize this workflow in an Obsidian vault, incrementally distill loose captures into connected knowledge, or refactor existing Sources and Knowledge when explicitly requested. Handles URLs, images, attachments, tools and repositories, verification, deduplication, canonical notes, meaningful links, noise removal, work reviews, concrete application cases, and reusable Knowledge System Prompts. Use when the user asks to initialize or organize an Inbox, vault, knowledge base, work review, or fragmented captures.
 ---
 
 # Obsidian Knowledge Organizer
@@ -22,7 +22,8 @@ Turn low-friction captures into verifiable, connected, revisable knowledge inste
 5. Once useful content and provenance are safely integrated, remove copied full text, comment threads, OCR dumps, processing prompts, UI chrome, duplicates, and tracking or signed URLs. Do not delete attachments without explicit permission.
 6. Search and reuse topics and entities. Add a wikilink only when its supporting, complementing, conflicting, or applied relationship is clear.
 7. When Knowledge contains reusable decision rules or domain guidance, maintain one ready-to-paste `## System Prompt` section, or the vault's existing localized equivalent. Write it as persistent system-level behavior for future related requests, not as a command to perform one immediate task. It must carry the note's reasoning framework, evidence standards, boundaries, and response behavior; use later conversation, attachments, or workspace context when relevant; and ask only the minimum question when a future request lacks critical input. Do not require placeholder fields.
-8. Verify sources, attachments, properties, links, Inbox outcomes, System Prompt uniqueness, and Base views. Re-run the inventory; unchanged input must produce no further edits.
+8. When a capture concerns a tool, library, repository, MCP server, API, service, or platform, verify it from primary documentation and include a small set of concrete application cases. Separate documented capabilities from AI-inferred uses, and make each case specific enough to show the goal, required input or context, workflow, expected output or value, prerequisites, and material limitations. Research and note-taking do not authorize installation, credentials, connections, scans, submissions, deployments, purchases, or production changes.
+9. Verify sources, attachments, properties, links, Inbox outcomes, System Prompt uniqueness, and Base views. Re-run the inventory; unchanged input must produce no further edits.
 
 Read [image-optimization.md](references/image-optimization.md) when processing convertible raster images. Read [technology-radar.md](references/technology-radar.md) only when organizing work reviews or refreshing an annual technology radar.
 

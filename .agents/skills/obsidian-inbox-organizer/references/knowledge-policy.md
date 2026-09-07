@@ -50,6 +50,19 @@ A Source is organized around one identifiable evidence unit. Use only the sectio
 
 Do not retain copied full pages, comment dumps, link previews, OCR transcripts, or processing prompts by default. Keep a quotation only when the source cannot be reconstructed, exact wording is material, or it records a commitment or work fact.
 
+### Tool and repository sources
+
+When the evidence unit is a tool, library, repository, MCP server, API, service, or platform, understand it from primary documentation rather than restating a social post or repository tagline. In addition to the applicable Source sections above:
+
+- identify the problem it addresses, its operating model, important inputs and outputs, dependencies, data flow, permissions, maturity signals, and known limitations;
+- add a small set of distinct, concrete application cases under `## Application Cases` or the vault's localized equivalent;
+- for each case, state the goal, required input or context, representative workflow, expected output or value, prerequisites, and material limitations or failure conditions;
+- distinguish applications explicitly documented by the maintainer from AI-inferred applications. An inferred case must be supported by verified capabilities and labeled as synthesis, not presented as a shipped feature;
+- prefer cases connected to the user's existing Knowledge, Projects, or recurring decisions. Avoid generic marketing examples and do not invent an integration merely because two tools share a topic;
+- include a safe evaluation or acceptance check when adoption would consume meaningful time, money, credentials, sensitive data, or operational authority.
+
+Researching a tool never authorizes installing it, creating accounts or keys, connecting an MCP client, submitting data, scanning a target, deploying it, purchasing it, or changing production. Record those as optional next actions that require their own authorization.
+
 ## Knowledge-note outcome
 
 Name Knowledge after the concept, question, or decision likely to be retrieved later, not after a single post. Use sections as needed:
