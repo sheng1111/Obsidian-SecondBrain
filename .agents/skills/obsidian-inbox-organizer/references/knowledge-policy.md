@@ -59,6 +59,7 @@ When the evidence unit is a tool, library, repository, MCP server, API, service,
 - for each case, state the goal, required input or context, representative workflow, expected output or value, prerequisites, and material limitations or failure conditions;
 - distinguish applications explicitly documented by the maintainer from AI-inferred applications. An inferred case must be supported by verified capabilities and labeled as synthesis, not presented as a shipped feature;
 - prefer cases connected to the user's existing Knowledge, Projects, or recurring decisions. Avoid generic marketing examples and do not invent an integration merely because two tools share a topic;
+- when the tool is security-relevant and verified capabilities support the use, include an authorized red-team case or short red-team positioning section. Identify whether it supports pre-engagement research, reconnaissance, test planning, controlled validation, reporting, or retesting; state what it does not perform; and preserve written authorization, target scope, rules of engagement, data handling, human validation, and stop conditions;
 - include a safe evaluation or acceptance check when adoption would consume meaningful time, money, credentials, sensitive data, or operational authority.
 
 Researching a tool never authorizes installing it, creating accounts or keys, connecting an MCP client, submitting data, scanning a target, deploying it, purchasing it, or changing production. Record those as optional next actions that require their own authorization.
