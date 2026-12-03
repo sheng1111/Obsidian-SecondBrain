@@ -151,7 +151,7 @@ Open the repository in Cursor and ask Agent to organize the Inbox. Cursor reads 
 | `30 Projects/Courses` | Course hubs and lesson notes |
 | `30 Projects/Work Reviews` | Periodic work evidence and annual overviews |
 | `90 Archive` | Retained material removed from daily use |
-| `99 System` | Local Bases, templates, and vault resources |
+| `99 System` | Local Bases, templates, and task prompt library |
 | `Attachments` | Images, PDFs, and other source files |
 
 ## Everyday workflow
@@ -173,6 +173,10 @@ Refactor all existing Sources and Knowledge from scratch, merge overlaps, remove
 ```
 
 The last request is intentionally explicit because a full refactor can rewrite many notes. Ordinary organization processes only the current Inbox snapshot and affected canonical notes.
+
+## Copy-paste task prompts
+
+Ask the organizer to create or maintain a local Markdown table for recurring tasks. A personal library in `99 System` can store a number, a short description, and the exact prompt to paste into a chat. Keep provenance or links to supporting notes outside the text meant for copying. Update an existing row when its purpose is already covered.
 
 ## Knowledge System Prompts
 

@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 import re
+import sys
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -132,6 +133,7 @@ def main():
     parser.add_argument("--pretty", action="store_true")
     args = parser.parse_args()
     report = build_report(args.vault.resolve())
+    sys.stdout.reconfigure(encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2 if args.pretty else None, sort_keys=True))
 
 

@@ -12,7 +12,8 @@
 - When the user asks to organize the Inbox, vault, sources, knowledge, or captures, use `.agents/skills/obsidian-inbox-organizer/SKILL.md` and its relevant references.
 - Organizing must improve knowledge, not merely move or summarize files. Clarify concepts, compare evidence, connect affected Sources, Knowledge, Projects, and work reviews, research missing facts when needed, and update the canonical note.
 - Distinguish user statements, source claims, verified facts, AI synthesis, and inference. Do not turn a partial anecdote into a general rule or present AI-generated understanding as the user's belief.
-- Search before writing. Re-running the organizer on unchanged input must not create duplicate notes, sections, properties, links, or System Prompts.
+- Search before writing. Re-running the organizer on unchanged input must not create duplicate notes, sections, properties, links, or prompts.
+- When requested, keep recurring task prompts in one local Markdown table under `99 System` or at the user's chosen location. Preserve deliberate wording, update entries by intent, and keep source links outside copyable prompt text.
 - When a Knowledge note contains reusable decision rules or domain guidance, maintain one ready-to-paste `System Prompt`. It is a persistent behavior layer for future related requests, not a one-off task command. It should carry the Knowledge note's reasoning framework, evidence standards, boundaries, and response behavior; use later conversation, attachments, or workspace context when relevant; and ask only the minimum question when a future request lacks essential context. Do not require placeholder fields.
 
 ## Vault model
@@ -22,7 +23,7 @@
 - `20 Knowledge`: reusable concept-, question-, or decision-centered synthesis.
 - `30 Projects`: outcome-oriented work, including `Courses` and `Work Reviews`.
 - `90 Archive`: retained material removed from daily use.
-- `99 System`: local views, templates, and system resources.
+- `99 System`: local views, templates, and task prompt library.
 - `Attachments`: local source files and media.
 - Use `areas` only for stable responsibility domains, starting with `work`, `learning`, and `life`. Put disciplines and technologies in `topics`; put named people, organizations, products, repositories, and works in `entities`. Search and reuse existing values first.
 
