@@ -12,7 +12,7 @@ Reuse the vault's established folders, language, and conventions. Use this map w
 | `99 System` | Local views, templates, and a task prompt library when requested |
 | `Attachments` | Local evidence and media |
 
-Use `type` (`source`, `knowledge`, `project`) and `status` (`inbox`, `active`, `reference`, `archived`) where the note and views need them. Keep `areas`, `topics`, and `entities` as YAML lists. Reuse existing values first. Use `work`, `learning`, and `life` for stable responsibility domains, topics for disciplines or technologies, and entities for named people, organizations, products, repositories, and works. Use a stable `source` URL and ISO dates for `captured` and `review_after` when known or useful. Keep current review dates for material decisions and unstable facts.
+Use `type` (`source`, `knowledge`, `project`) and `status` (`inbox`, `active`, `reference`, `archived`) where the note and views need them. Keep `areas`, `topics`, and `entities` as YAML lists. Reuse existing values first. Use `work`, `learning`, and `life` for stable responsibility domains, topics for disciplines or technologies, and entities for named people, organizations, products, repositories, and works. Use a stable `source` URL and ISO dates for `captured` and `review_after` when known or useful. Keep current review dates for material decisions and unstable facts. A text `evidence_gap` can surface the exact missing image, section, transcript, or source in a Base. Clear it after resolution. Use the note body for attempts and next inputs.
 
 ## Sources
 

@@ -1,33 +1,18 @@
-# Batch organization and verification
+# Batch verification and migration
 
-## Establish a baseline
+Take a snapshot of the requested files. For media-heavy batches, run `python3 scripts/capture_manifest.py <scope>` from the skill directory, or pass the full script path from the vault root. Use [preflight_inventory.py](../scripts/preflight_inventory.py) for duplicate candidates across the vault. Inventory output is private. Treat matches as candidates and decide equivalence from stable IDs, canonical URLs, hashes, and meaning.
 
-Snapshot the requested paths before processing and leave captures added during the run for the next pass. Record Git status when the vault is a checkout. For batch work or duplicate investigation, run the read-only [inventory script](../scripts/preflight_inventory.py) with Python 3 from the vault root.
+An organization run succeeds when every in-scope capture has an outcome: integrated, waiting on a material gap, or retained for reference. Confirm the user can find the resulting answer or task through a link, search, or a Base view. Keep the source identity and unique evidence reachable. Verify the result before moving a capture.
 
-```bash
-python3 .agents/skills/obsidian-inbox-organizer/scripts/preflight_inventory.py . --pretty
-```
+- Prefer the Obsidian CLI for moves and renames. If unavailable, check path-dependent links and relative embeds before a same-name move. Update related links and spot-check backlinks.
+- Move fully integrated originals to the archive if retained. Keep captures with a material unresolved gap in a dedicated queue. Only remove absorbed text within the authorized scope and after verifying recoverability. Preserve attachments unless deletion is explicitly authorized.
+- For a redesign, use representative captures and retrieval questions as acceptance tests. Show how a note is found, updated, and reused. Use a Markdown home note for task-oriented links and a Base for operational queues when these improve navigation.
+- Verify duplicate-free updates on unchanged input. An inventory rerun tests deterministic bookkeeping. Revisit a real capture to verify whether the workflow improves evidence recovery.
 
-If Python is unavailable, inventory the relevant paths and source URLs with available tools. The script lists candidates, including deliberate citations to the same URL. Compare stable post IDs and canonical URLs, then exact file hashes and meaning as needed. Use Obsidian CLI for links and properties when available. Otherwise, search the Markdown and inspect affected links before moving or renaming anything. Preserve the basename and skip moves with unresolved path-dependent links until those links can be handled safely.
+## Worked examples
 
-## Read what matters and write once
+- A share contains a subtitle video behind a failed page. Resolve the post, find the public embed or publisher's original, and inspect relevant timestamps. Label an unobserved speech claim separately from visible slides.
+- An expired remote carousel includes a method absent from the caption. Check the post for fresh image links or a matching local copy. If unavailable, leave the specific slides open in the queue while integrating verified caption text.
+- A known engineering method appears in two sources. Update the canonical decision note and link each source only for the claim it supports. Add a reusable task prompt if requested.
 
-Use the original page, publisher, maintainer, standard, or reliable saved excerpt. Check material attachments and preserve them. For video, use an attributable description or transcript and label what you could inspect. For a signed image URL, retain a material image locally when available and keep its source identity. Skip decorative previews and tracking assets. Mark a login, missing transcript, broken link, or unreadable image once beside the affected capture, and update that marker only when the evidence or next check changes.
-
-Write the smallest result that serves later retrieval. Keep essential quotations and attribution. Exclude copied pages, comments, OCR dumps, and transient URLs from the canonical note unless they carry unique evidence. Retire absorbed captures after checking the destination. In routine organization, archive recoverable originals when the provenance or completeness of extraction calls for it. Remove fully absorbed text only within the authorized scope and after verifying its recoverability. Never delete attachments without explicit permission.
-
-## Verify by scenario
-
-- **Two shares of the same article:** Keep one canonical evidence unit and any unique context. A second pass should produce no new note, duplicate link, or date-only churn.
-- **Social post plus inaccessible video:** Document what the saved excerpt supports and record the missing original or transcript. Keep the unresolved evidence.
-- **A copied task prompt and related Knowledge:** Keep one copyable row for each distinct intent and link to the existing durable rules. Check that the pasted prompt makes sense in a fresh task.
-- **A move or merge:** Confirm destination contents, link resolution, attachment references, and unique evidence. Check affected Base views when their inputs changed. Repeat the inventory after a substantial batch.
-
-For skill changes, compare outputs on representative captures such as these. Check discovery descriptions, resource paths, and local-only data handling. Record which checks were exercised and any limits.
-
-## References for maintaining the skill
-
-- [OpenAI Build skills](https://learn.chatgpt.com/docs/build-skills)
-- [Anthropic Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
-- [Agent Skills specification](https://agentskills.io/specification)
-- [Obsidian CLI](https://obsidian.md/help/cli)
+[Obsidian CLI](https://obsidian.md/help/cli) · [Obsidian Bases](https://obsidian.md/help/bases) · [Andy Matuschak on concept-oriented notes](https://notes.andymatuschak.org/z5E5QawiXCMbtNtupvxeoEX)

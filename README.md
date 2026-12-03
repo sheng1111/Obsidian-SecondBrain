@@ -17,9 +17,17 @@
 
 An agent-maintained Obsidian vault that turns low-friction captures into connected, verifiable, reusable knowledge.
 
-Drop rough notes, URLs, screenshots, PDFs, videos, or work updates into `00 Inbox`. Then ask Codex, Claude Code, or Cursor to organize the vault. The included skill reads the source material, removes noise, checks for duplicates, updates canonical notes, connects related ideas, and turns suitable Knowledge into ready-to-paste System Prompts for future related work in other AI applications.
+Drop rough notes, URLs, screenshots, PDFs, videos, or work updates into `00 Inbox`. Then ask Codex, Claude Code, or Cursor to organize the vault. The organizer follows the evidence inside a capture, recovers material through public alternatives when available, and updates the note or prompt you will actually reuse.
 
 The repository is a reusable system, not a published personal vault. Personal notes and attachments are ignored by Git by default; only the empty folder structure, agent instructions, skills, scripts, and project documentation are versioned.
+
+## How the vault works
+
+Capture first. The organizer reads the actual post, linked sources, visual evidence, or media. A failed share link is a retrieval problem. The organizer checks for the original item, a public embed, or an attributable copy before recording the remaining gap.
+
+Write for the question you will ask again. One short finding can be integrated directly into a relevant concept note. Preserve an independent Source when the material has evidence worth revisiting. Use wikilinks for specific relationships and Obsidian Bases for work queues. A local Markdown home can link frequent tasks, recurring prompts, and the missing-evidence queue.
+
+When a part is still missing, keep a short text property such as evidence_gap on the affected Inbox note and explain what was tried. In a Base, use this property to keep recovery items visible separately from new captures. See the [evidence retrieval guide](.agents/skills/obsidian-inbox-organizer/references/evidence-retrieval.md).
 
 ## What it does
 
